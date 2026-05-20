@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Peminjaman Jam Tangan</title>
+    <link rel="stylesheet" href="pixel style.css">
+</head>
+<body>
+
+<h1>Konfirmasi Peminjaman</h1>
+
+<div class="box">
+    <h2>Form Peminjaman</h2>
+    <form id="formPinjam">
+        <input type="text" id="nama" placeholder="Nama Peminjam" required>
+        
+        <input type="text" id="jam" readonly style="background-color: #f1f3f4; cursor: not-allowed;" title="Jam dipilih dari halaman beranda">
+        
+        <div class="date-input-container">
+            <span class="date-label"></span>
+            <input type="date" id="tanggal" required>
+        </div>
+
+        <div class="button-group">
+            <a href="peminjaman jam tangan 1.html" class="btn-kembali">Kembali</a>
+            <button type="submit" class="btn-pinjam">Pinjam</button>
+        </div>
+    </form>
+</div>
+
+<div class="box">
+    <h2>Daftar Peminjaman</h2>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama</th>
+                    <th>Jam</th>
+                    <th>Tanggal</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="dataPinjam"></tbody>
+        </table>
+    </div>
+</div>
+
+    <script src="pixel style.js"></script>
+</body>
+</html>

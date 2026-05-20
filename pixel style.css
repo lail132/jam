@@ -1,0 +1,131 @@
+:root {
+    --google-blue: #4285F4;
+    --google-red: #EA4335;
+    --google-green: #34A853;
+    --bg-color: #F8F9FA;
+    --card-bg: #FFFFFF;
+    --text-main: #202124;
+    --text-sub: #5F6368;
+    --border: #DADCE0;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    padding: 40px 20px;
+    margin: 0;
+}
+
+h1 {
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-sub);
+    margin-bottom: 20px;
+}
+
+.box {
+    background: var(--card-bg);
+    padding: 28px;
+    margin: 0 auto 24px auto;
+    max-width: 700px;
+    border-radius: 28px; /* Pixel Style */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    box-sizing: border-box;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    font-size: 1rem;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border: 2px solid var(--google-blue);
+    padding: 13px;
+}
+
+.button-group {
+    display: flex;
+    gap: 12px; 
+    margin-top: 24px;
+}
+
+.btn-kembali, .btn-pinjam {
+    flex: 1;
+    padding: 14px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-kembali { background: #F1F3F4; color: var(--text-main); }
+.btn-pinjam { background: var(--google-blue); color: white; }
+
+/* Tabel */
+.table-container { width: 100%; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 500px; }
+th { text-align: left; color: var(--text-sub); padding: 12px; border-bottom: 2px solid #F1F3F4; }
+td { padding: 16px 12px; border-bottom: 1px solid #F1F3F4; }
+
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.status-dipinjam { background: #E8F0FE; color: var(--google-blue); }
+.status-kembali { background: #E6F4EA; color: var(--google-green); }
+
+/* Aksi */
+.action-cell { display: flex; align-items: center; gap: 10px; }
+
+.kembali-aksi {
+    background: #FBBC05;
+    color: #202124;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.hapus-aksi {
+    background: transparent;
+    color: var(--google-red);
+    border: 1px solid #FAD2CF;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 8px;
+    display: flex;
+    transition: 0.2s;
+}
+
+.hapus-aksi:hover {
+    background: #FEECEB; 
+}
+input[type="date"] {
+    appearance: none;
+    -webkit-appearance: none;
+    min-height: 50px;
+}
+
+input[type="date"]:not(:focus):not(:valid):before {
+    content: "Tanggal Peminjaman";
+    margin-right: 0.5em;
+    color: var(--text-sub);
+}

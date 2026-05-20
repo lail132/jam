@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda Peminjaman Jam Tangan</title>
+    <link rel="stylesheet" href="peminjaman jam tangan 1.css">
+     <link rel="stylesheet" href="navbar peminjamanan .css">
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="logo">jamku</div>
+    <ul class="nav-menu">
+        <li><a href="peminjaman jam tangan 1.html">Beranda</a></li>
+    </ul>
+</nav>
+    <!--<header>
+    <h1>Peminjaman Jam Tangan</h1>
+    <p>Pilih jam favoritmu dengan mudah</p>
+</header>-->
+
+<section class="produk">
+    <div class="card" onclick="toggleDeskripsi(event, this)">
+        <img src="rolex.jpg" alt="Rolex">
+        <h3>Rolex</h3>
+        <p class="hint">Klik kotak untuk detail</p>
+        <div class="deskripsi-lengkap">
+            <p>⌚ Jam Tangan Rolex</p>
+
+            <p>Rolex adalah jam tangan kelas premium dengan kualitas yang tidak perlu diragukan lagi. Dibuat dari bahan stainless steel dan emas berkualitas tinggi, jam Rolex terlihat mewah, bersih, dan elegan.
+Mesinnya sangat presisi dan awet, bahkan bisa dipakai puluhan tahun. Banyak model Rolex yang tahan air, cocok untuk aktivitas formal maupun santai. Jam ini juga menjadi simbol prestise dan kepercayaan diri</p>
+        </div>
+        <button class="btn-aksi" onclick="pinjam('Rolex')">Pinjam</button>
+    </div>
+
+    <div class="card" onclick="toggleDeskripsi(event, this)">
+        <img src="CASIO.jpg" alt="Casio">
+        <h3>Casio</h3>
+        <p class="hint">Klik kotak untuk detail</p>
+        <div class="deskripsi-lengkap">
+            <p>⌚ Jam Tangan Casio</p>
+
+            <p>Casio terkenal sebagai jam tangan yang kuat, praktis, dan tahan lama. Dilengkapi dengan baterai awet, bahkan bisa bertahan bertahun-tahun tanpa ganti.
+Sebagian besar jam Casio anti air, tahan benturan, dan cocok untuk aktivitas sehari-hari maupun olahraga. Desainnya modern dan simpel, harganya juga terjangkau, sehingga sangat digemari pelajar hingga orang dewasa.</p>
+        </div>
+        <button class="btn-aksi" onclick="pinjam('Casio')">Pinjam</button>
+    </div>
+
+    <div class="card" onclick="toggleDeskripsi(event, this)">
+        <img src="seiko.jpg" alt="Seiko">
+        <h3>Seiko</h3>
+        <p class="hint">Klik kotak untuk detail</p>
+        <div class="deskripsi-lengkap">
+            <p>⌚ Jam Tangan Seiko</p>
+
+            <p>Seiko adalah jam tangan yang terkenal akan ketelitian dan keawetan mesinnya. Dibuat dengan teknologi Jepang yang sangat presisi, jam Seiko memiliki kualitas kuat dan tahan lama.
+Desainnya elegan dan rapi, baterainya awet, serta banyak model yang anti air. Seiko cocok untuk orang yang menginginkan jam tangan berkualitas tinggi dengan harga seimbang.</p>
+        </div>
+        <button class="btn-aksi" onclick="pinjam('Seiko')">Pinjam</button>
+    </div>
+
+    <div class="card" onclick="toggleDeskripsi(event, this)">
+        <img src="fossil.jpg" alt="Fossil">
+        <h3>Fossil</h3>
+        <p class="hint">Klik kotak untuk detail</p>
+        <div class="deskripsi-lengkap">
+            <p>⌚ Jam Tangan Fossil</p>
+
+            <p>Fossil memiliki desain yang stylish, modern, dan elegan. Jam ini dibuat dari bahan berkualitas tinggi sehingga terlihat bersih dan menarik saat dipakai.
+Baterainya tahan lama, mesinnya halus, dan banyak model Fossil yang tahan air. Cocok digunakan untuk acara formal maupun kasual, membuat penampilan terlihat lebih keren dan berkelas</p>
+        </div>
+        <button class="btn-aksi" onclick="pinjam('Fossil')">Pinjam</button>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Peminjaman Jam Tangan</p>
+</footer>
+
+<script src="peminjaman jam tangan 1.js"></script>
+</body>
+</html>

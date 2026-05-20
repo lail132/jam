@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background: skyblue;
+    padding: 20px;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+.box {
+    background: lightgrey;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 700px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 450px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px; 
+    margin-top: 15px;
+}
+
+.btn-kembali, .btn-pinjam {
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-kembali {
+    background: #6c757d;
+    color: white;
+}
+.btn-pinjam {
+    background: green;
+    color: greenyellow;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px; 
+    text-align: center; 
+}
+th {
+    background: green;
+    color: white; 
+}
+
+.kembali-aksi {
+    background: orange;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+}
